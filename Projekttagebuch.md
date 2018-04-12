@@ -1,5 +1,6 @@
-# Projekttagebuch (bis 9.04.2018)
+# Projekttagebuch
 
+Bis 9.04.2018:
 * Gruppennamen benannt (Jelly)
 * Erste Designentwürfe erstellt 
 * Bootstrap als Möglichkeit in Betracht gezogen
