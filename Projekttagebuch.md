@@ -22,6 +22,16 @@ Bis 23.04.2018
 * Anlegen von Ordnern und Verschieben von Dateien in Ordner - cg090
 * Teilen von Dateien mit anderen Nutzern und Nichtnutzern, rückgängig machen des Teilens möglich - sd105
 
+Stand 23.04.2018
+Upload muss aufgeteilt werden
+Aufklappmenü wird verwendet 
+alle Uploadfunktionen in einer Datei schreiben
+kein Drag and Drop
 
+Bis 30.04.2018
+Design festlegen
+Aufklappmenü coden
+Testen der Lösch- und Movefunktion
+HTML Gerüst aufstellen 
 
 
