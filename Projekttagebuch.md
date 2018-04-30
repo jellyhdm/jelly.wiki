@@ -35,10 +35,10 @@ Bis 30.04.2018
 * HTML Gerüst aufstellen 
 
 Stand 30.04.2018
-Aufklappmenü und erstes Design steht
-Funktion Löschen und Umbenennen steht
+* Aufklappmenü und erstes Design steht
+* Funktion Löschen und Umbenennen steht
 
 Bis 7.05.2018
-Design von löschen und umbennenen
-Mobile version muss angepasst werden
-Prio liegt auf Upload
+* Design von löschen und umbennenen
+* Mobile version muss angepasst werden
+* Prio liegt auf Upload
